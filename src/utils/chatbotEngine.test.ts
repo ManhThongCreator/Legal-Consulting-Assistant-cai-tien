@@ -50,23 +50,26 @@ test('Levenshtein counts Unicode code points and handles empty strings', () => {
   assert.equal(calculateLevenshtein('', '中文'), 2);
 });
 
-test('bundled starter questions and records are generic and have unique IDs', () => {
+test('bundled legal questions and records have unique IDs and valid source metadata', () => {
   assert.ok(suggestedQuestions.length > 0);
   assert.ok(qaData.length > 0);
   assertUniqueIds(suggestedQuestions);
   assertUniqueIds(qaData);
+  assertUniqueIds(demiKnowledgeData.legalSources);
   assert.ok(suggestedQuestions.every(({ id, topic, question }) =>
     id.trim() && topic.trim() && question.trim()
-  ));
-  assert.ok(suggestedQuestions.every(({ id, topic, question }) =>
-    !['sug-capabilities', 'sug-translation', 'sug-privacy'].includes(id) &&
-    !['Dịch thuật', 'Khả năng AI', 'Quyền riêng tư'].includes(topic) &&
-    !/Demi có thể hỗ trợ những lĩnh vực nào\?|Dữ liệu trò chuyện của Demi được xử lý ở đâu\?/u.test(question)
   ));
   assert.ok(qaData.every(({ id, keywords, answer }) =>
     id.trim() && keywords.length > 0 && keywords.every((word) => word.trim()) && answer.trim()
   ));
-  assert.equal(demiKnowledgeData.legalSources.length, 0);
+  assert.ok(demiKnowledgeData.legalSources.length > 0);
+  assert.ok(demiKnowledgeData.legalSources.every(({ id, title, url, effectiveDate }) =>
+    id.trim() &&
+    title.trim() &&
+    new URL(url).protocol === 'https:' &&
+    /^\d{4}-\d{2}-\d{2}$/u.test(effectiveDate)
+  ));
+  assert.ok(qaData.some(({ id, sourceNote }) => id.startsWith('road-') && sourceNote?.trim()));
 });
 
 test('exact knowledge lookup works across languages without source-specific rules', () => {
