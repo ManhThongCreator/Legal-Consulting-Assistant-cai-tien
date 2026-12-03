@@ -44,6 +44,28 @@ test('character n-grams and similarity are deterministic for multilingual text',
   assert.ok(calculateSimilarity('explain an algorithm', 'explain the algorithm') > 0.3);
 });
 
+test('knowledge matching tolerates missing Vietnamese accents and small typos', () => {
+  const entry = {
+    question: 'Cách đăng ký giấy phép lái xe ô tô?',
+    keywords: [],
+    answer: 'Thông tin về giấy phép lái xe.',
+  };
+
+  const missingAccents = findBestAnswer(
+    'cach dang ky giay phep lai xe o to',
+    [entry],
+  );
+  assert.equal(missingAccents.status, 'matched');
+  assert.equal(missingAccents.answer, entry.answer);
+
+  const typo = findBestAnswer(
+    'cach dang ki giay phep lai xe o to',
+    [entry],
+  );
+  assert.equal(typo.status, 'matched');
+  assert.equal(typo.answer, entry.answer);
+});
+
 test('Levenshtein counts Unicode code points and handles empty strings', () => {
   assert.equal(calculateLevenshtein('🙂', ''), 1);
   assert.equal(calculateLevenshtein('café', 'cafe'), 1);
@@ -72,6 +94,29 @@ test('bundled legal questions and records have unique IDs and valid source metad
   assert.ok(qaData.some(({ id, sourceNote }) => id.startsWith('road-') && sourceNote?.trim()));
 });
 
+test('bundled traffic-law knowledge distinguishes original and amended effective dates', () => {
+  const timeline = findBestAnswer(
+    'Luật Trật tự, an toàn giao thông đường bộ được thông qua và có hiệu lực từ khi nào?',
+    qaData,
+  );
+  assert.equal(timeline.status, 'matched');
+  assert.match(timeline.answer, /27\/06\/2024/u);
+  assert.match(timeline.answer, /01\/01\/2025/u);
+  assert.match(timeline.answer, /01\/07\/2026/u);
+
+  const childSafety = findBestAnswer(
+    'thiết bị an toàn cho trẻ em trên ô tô áp dụng từ khi nào',
+    qaData,
+  );
+  assert.equal(childSafety.status, 'matched');
+  assert.match(childSafety.answer, /01\/01\/2026/u);
+  assert.match(childSafety.answer, /01\/07\/2026/u);
+  assert.equal(
+    demiKnowledgeData.legalSources.find(({ id }) => id === 'law-118-2025')?.effectiveDate,
+    '2026-07-01',
+  );
+});
+
 test('exact knowledge lookup works across languages without source-specific rules', () => {
   const entry = {
     id: 'alphabet',
@@ -83,9 +128,20 @@ test('exact knowledge lookup works across languages without source-specific rule
   assert.equal(findBestAnswer('Câu hỏi không có dữ kiện', []).status, 'unknown');
 });
 
-test('starter prompts offer general topics without pretending the static index answers all of them', () => {
-  assert.ok(suggestedQuestions.some(({ id }) => id === 'sug-ideas'));
-  assert.ok(suggestedQuestions.some(({ id }) => id === 'sug-research'));
+test('starter prompts focus on traffic law and each suggestion has a bundled answer', () => {
+  assert.ok(suggestedQuestions.every(({ id, question }) =>
+    id.startsWith('sug-road-') &&
+    findBestAnswer(question, qaData).status === 'matched'
+  ));
+  const helmetFine = findBestAnswer(
+    'Không đội mũ bảo hiểm hoặc không cài quai đúng cách bị phạt bao nhiêu?',
+    qaData,
+  );
+  assert.match(helmetFine.answer, /400\.000 đến 600\.000 đồng/u);
+  assert.match(helmetFine.entry.sourceNote, /Nghị định 168\/2024\/NĐ-CP/u);
+  assert.ok(suggestedQuestions.some(({ question }) =>
+    question.includes('mũ bảo hiểm') && question.includes('phạt')
+  ));
   const alphabet = findBestAnswer('english alphabet', qaData);
   assert.equal(alphabet.status, 'matched');
   assert.match(alphabet.answer, /\b26\b/);

@@ -78,10 +78,7 @@ export function calculateCharacterSimilarity(left, right, size = 3) {
   return (2 * overlap) / (a.size + b.size);
 }
 
-export function calculateSimilarity(left, right) {
-  const a = normalizeText(left);
-  const b = normalizeText(right);
-  if (!a || !b) return 0;
+function calculateNormalizedSimilarity(a, b) {
   if (a === b) return 1;
 
   const editSimilarity =
@@ -99,6 +96,19 @@ export function calculateSimilarity(left, right) {
     1,
     characterSimilarity * 0.5 + keywordSimilarity * 0.3 + editSimilarity * 0.2,
   ));
+}
+
+export function calculateSimilarity(left, right) {
+  const a = normalizeText(left);
+  const b = normalizeText(right);
+  if (!a || !b) return 0;
+
+  const foldedA = normalizeSearchText(left);
+  const foldedB = normalizeSearchText(right);
+  return Math.max(
+    calculateNormalizedSimilarity(a, b),
+    calculateNormalizedSimilarity(foldedA, foldedB),
+  );
 }
 
 export function findBestAnswer(question, entries = [], options = {}) {

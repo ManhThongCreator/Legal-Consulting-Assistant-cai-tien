@@ -65,7 +65,7 @@ describe('chat learning interactions', () => {
 
 
 describe('offline application startup', () => {
-  it('uses general bundled knowledge without making a network request', () => {
+  it('shows traffic-law suggestions without making a network request', () => {
     const fetchMock = vi.fn();
     vi.stubGlobal('fetch', fetchMock);
     Object.defineProperty(HTMLElement.prototype, 'scrollTo', {
@@ -79,9 +79,10 @@ describe('offline application startup', () => {
     expect(screen.getByText('Trợ lý AI đa lĩnh vực - Demi')).toBeTruthy();
     const welcome = within(screen.getByTestId('chat-messages-area'));
     expect(welcome.getByRole('heading', { name: 'Bạn muốn bắt đầu từ đâu?' })).toBeTruthy();
-    expect(welcome.getByText('Giúp tôi phân tích một ý tưởng và tìm các hướng tiếp cận.')).toBeTruthy();
+    expect(welcome.getByText('Không đội mũ bảo hiểm hoặc không cài quai đúng cách bị phạt bao nhiêu?')).toBeTruthy();
     expect(welcome.queryByText('Bảng chữ cái tiếng Anh gồm những chữ nào?')).toBeNull();
-    expect(screen.getByText('Giúp tôi tóm tắt một chủ đề và nêu những điểm cần kiểm chứng.')).toBeTruthy();
+    expect(welcome.getByText('Gặp đèn vàng hoặc đèn đỏ thì phải xử lý thế nào?')).toBeTruthy();
+    expect(screen.queryByText('Giúp tôi tóm tắt một chủ đề và nêu những điểm cần kiểm chứng.')).toBeNull();
     expect(fetchMock).not.toHaveBeenCalled();
   });
 });

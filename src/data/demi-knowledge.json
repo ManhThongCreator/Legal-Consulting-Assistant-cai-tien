@@ -1,134 +1,88 @@
 {
   "suggestedQuestions": [
     {
-      "id": "sug-capabilities",
-      "topic": "Tổng quan",
-      "question": "Demi có thể hỗ trợ những việc gì?"
+      "id": "sug-road-helmet-fine",
+      "topic": "Mũ bảo hiểm & mức phạt",
+      "question": "Không đội mũ bảo hiểm hoặc không cài quai đúng cách bị phạt bao nhiêu?"
     },
     {
-      "id": "sug-programming",
-      "topic": "Lập trình",
-      "question": "Bạn có thể giúp tôi tìm lỗi trong đoạn code này không?"
-    },
-    {
-      "id": "sug-explanation",
-      "topic": "Giải thích",
-      "question": "Hãy giải thích một khái niệm phức tạp theo cách dễ hiểu."
-    },
-    {
-      "id": "sug-ideas",
-      "topic": "Ý tưởng",
-      "question": "Giúp tôi phân tích một ý tưởng và tìm các hướng tiếp cận."
-    },
-    {
-      "id": "sug-learning",
-      "topic": "Học tập",
-      "question": "Hãy giúp tôi lập lộ trình học một kỹ năng mới."
-    },
-    {
-      "id": "sug-writing",
-      "topic": "Viết nội dung",
-      "question": "Bạn có thể giúp tôi viết và chỉnh sửa văn bản không?"
-    },
-    {
-      "id": "sug-translation",
-      "topic": "Dịch thuật",
-      "question": "Bạn có thể hỗ trợ dịch thuật như thế nào?"
-    },
-    {
-      "id": "sug-research",
-      "topic": "Tìm hiểu",
-      "question": "Giúp tôi tóm tắt một chủ đề và nêu những điểm cần kiểm chứng."
-    },
-    {
-      "id": "sug-alcohol",
-      "topic": "Nồng độ cồn",
-      "question": "Mức phạt nồng độ cồn?"
-    },
-    {
-      "id": "sug-helmet",
+      "id": "sug-road-helmet-rule",
       "topic": "Mũ bảo hiểm",
-      "question": "Quy định đội mũ bảo hiểm?"
+      "question": "Người lái và người ngồi sau xe máy phải đội mũ bảo hiểm thế nào?"
     },
     {
-      "id": "sug-underage",
-      "topic": "Độ tuổi lái xe",
-      "question": "Đi xe máy khi chưa đủ tuổi bị phạt bao nhiêu?"
+      "id": "sug-road-traffic-lights",
+      "topic": "Đèn tín hiệu",
+      "question": "Gặp đèn vàng hoặc đèn đỏ thì phải xử lý thế nào?"
     },
     {
-      "id": "sug-crossing",
-      "topic": "Người đi bộ",
-      "question": "Kỹ năng qua đường an toàn?"
+      "id": "sug-road-phone",
+      "topic": "Điện thoại khi lái xe",
+      "question": "Có được cầm điện thoại khi đang điều khiển xe không?"
     },
     {
-      "id": "sug-redlight",
-      "topic": "Tín hiệu đèn",
-      "question": "Mức phạt vượt đèn đỏ?"
+      "id": "sug-road-alcohol",
+      "topic": "Nồng độ cồn",
+      "question": "Luật quy định thế nào về việc lái xe sau khi uống rượu bia?"
     },
     {
-      "id": "sug-phone",
-      "topic": "Thiết bị di động",
-      "question": "Dùng điện thoại khi lái xe bị phạt sao?"
+      "id": "sug-road-speed",
+      "topic": "Tốc độ & khoảng cách",
+      "question": "Khi nào cần giảm tốc độ và giữ khoảng cách an toàn?"
     },
     {
-      "id": "sug-road-law-overview",
-      "topic": "Luật giao thông",
-      "question": "Luật Trật tự, an toàn giao thông đường bộ có hiệu lực khi nào?"
+      "id": "sug-road-child-safety",
+      "topic": "An toàn trẻ em",
+      "question": "Trẻ em đi ô tô cần dùng thiết bị an toàn từ khi nào?"
     },
     {
-      "id": "sug-driver-license",
-      "topic": "Giấy phép lái xe",
-      "question": "Hạng GPLX nào lái xe ô tô 7 chỗ?"
-    },
-    {
-      "id": "sug-accident",
-      "topic": "Tai nạn giao thông",
-      "question": "Sau tai nạn phải làm gì?"
-    },
-    {
-      "id": "sug-turn",
-      "topic": "Chuyển hướng",
-      "question": "Quy định khi rẽ, quay đầu xe?"
-    },
-    {
-      "id": "sug-highway",
+      "id": "sug-road-highway",
       "topic": "Đường cao tốc",
-      "question": "Đi vào và ra đường cao tốc như thế nào?"
+      "question": "Cần làm gì khi nhập làn hoặc ra khỏi đường cao tốc?"
     },
     {
-      "id": "sug-priority",
-      "topic": "Xe ưu tiên",
-      "question": "Người tham gia giao thông phải làm gì khi gặp xe ưu tiên?"
+      "id": "sug-road-accident",
+      "topic": "Tai nạn giao thông",
+      "question": "Sau khi xảy ra tai nạn giao thông, người liên quan cần làm gì?"
     },
     {
-      "id": "sug-vehicle-class",
-      "topic": "Phân loại xe",
-      "question": "Xe mô tô, xe gắn máy và xe cơ giới khác nhau thế nào?"
+      "id": "sug-road-timeline",
+      "topic": "Hiệu lực luật",
+      "question": "Luật Trật tự, an toàn giao thông đường bộ có hiệu lực từ ngày nào?"
+    },
+    {
+      "id": "sug-road-pedestrians",
+      "topic": "Người đi bộ",
+      "question": "Người đi bộ cần đi và qua đường như thế nào?"
     }
   ],
   "legalSources": [
     {
-      "id": "decree-168-2024",
-      "title": "Nghị định 168/2024/NĐ-CP — Cổng Thông tin điện tử Chính phủ",
-      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2",
-      "effectiveDate": "2025-01-01"
-    },
-    {
       "id": "law-36-2024",
       "title": "Luật 36/2024/QH15 — Luật Trật tự, an toàn giao thông đường bộ",
       "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-trat-tu-an-toan-giao-thong-duong-bo-119240909105718285.htm",
+      "adoptedDate": "2024-06-27",
       "effectiveDate": "2025-01-01"
     },
     {
       "id": "law-118-2025",
-      "title": "Luật 118/2025/QH15 — sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự (có sửa Luật Trật tự, an toàn giao thông đường bộ)",
+      "title": "Luật 118/2025/QH15 — sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự",
       "url": "https://vanban.chinhphu.vn/?docid=216534&orggroupid=1&pageid=27160",
+      "issuedDate": "2025-12-10",
       "effectiveDate": "2026-07-01"
     },
     {
+      "id": "decree-168-2024",
+      "title": "Nghị định 168/2024/NĐ-CP — xử phạt vi phạm giao thông đường bộ",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212167&classid=1&orggroupid=2",
+      "issuedDate": "2024-12-26",
+      "effectiveDate": "2025-01-01"
+    },
+    {
       "id": "decree-238-2026",
-      "title": "Nghị định 238/2026/NĐ-CP — sửa đổi, bổ sung Nghị định 168/2024/NĐ-CP",
+      "title": "Nghị định 238/2026/NĐ-CP — sửa đổi, bổ sung một số điều của Nghị định 168/2024/NĐ-CP",
       "url": "https://vanban.chinhphu.vn/?docid=218613&pageid=27160&typegroupid=4",
+      "issuedDate": "2026-06-26",
       "effectiveDate": "2026-08-15"
     }
   ],
@@ -254,329 +208,183 @@
       "answer": "Bảng chữ cái tiếng Anh hiện đại có 26 chữ cái: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z. Mỗi chữ có dạng viết hoa và viết thường."
     },
     {
-      "id": "road-law-36-overview",
+      "id": "road-law-timeline",
       "keywords": [
-        "luật trật tự an toàn giao thông đường bộ",
-        "Luật 36/2024/QH15",
-        "luật 36 có hiệu lực",
-        "luật giao thông mới"
+        "Luật Trật tự, an toàn giao thông đường bộ được thông qua và có hiệu lực từ khi nào?",
+        "Luật 36/2024/QH15 thông qua ngày nào",
+        "Luật giao thông đường bộ có hiệu lực khi nào",
+        "mốc thời gian Luật Trật tự an toàn giao thông đường bộ",
+        "Luật 118/2025/QH15 có hiệu lực ngày nào",
+        "văn bản hợp nhất 55/VBHN-VPQH"
       ],
-      "answer": "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 do Quốc hội khóa XV thông qua ngày 27/6/2024, có hiệu lực từ 01/01/2025. Khoản 3 Điều 10 về chỗ ngồi và thiết bị an toàn cho trẻ em trên ô tô có hiệu lực từ 01/01/2026. Luật quy định quy tắc, phương tiện, người tham gia giao thông, tuần tra kiểm soát, tai nạn, quản lý nhà nước và trách nhiệm liên quan.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 88."
+      "answer": "Mốc chính như sau: Quốc hội thông qua Luật 36/2024/QH15 ngày 27/06/2024; luật có hiệu lực chung từ 01/01/2025 theo Điều 88. Luật gốc từng ghi khoản 3 Điều 10 có hiệu lực từ 01/01/2026. Sau đó, Luật 118/2025/QH15 được ban hành ngày 10/12/2025 và có hiệu lực từ 01/07/2026; theo bản hợp nhất 55/VBHN-VPQH được cung cấp, mốc áp dụng khoản 3 Điều 10 đã được sửa thành 01/07/2026. Vì vậy, khi hỏi về một thời điểm cụ thể, cần đối chiếu quy định đã có hiệu lực đúng vào ngày đó, thay vì dùng riêng bản luật gốc hoặc cho rằng mọi nội dung sửa đổi đều có hiệu lực cùng lúc.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 88; Luật 118/2025/QH15 và bản hợp nhất 55/VBHN-VPQH do người dùng cung cấp."
+    },
+    {
+      "id": "road-law-versions",
+      "keywords": [
+        "bản gốc và bản hợp nhất luật giao thông khác nhau thế nào",
+        "bản hợp nhất 55/VBHN-VPQH là gì",
+        "luật giao thông hiện hành bản nào",
+        "Luật 36/2024/QH15 đã sửa đổi chưa",
+        "nên tra luật gốc hay văn bản hợp nhất"
+      ],
+      "answer": "Tệp DOCX là Luật 36/2024/QH15 ở thời điểm ban đầu; PDF 55/VBHN-VPQH là bản hợp nhất có ghi chú các nội dung sửa đổi, trong đó có Luật 118/2025/QH15. Có thể dùng bản hợp nhất để đọc các quy định đã được cập nhật liền mạch, nhưng cần xem chú thích và ngày hiệu lực của từng nội dung: ngày ban hành văn bản sửa đổi không đồng nghĩa mọi sửa đổi đã có hiệu lực ngay. Khi trả lời, Demi sẽ nêu văn bản, điều khoản và mốc áp dụng nếu tài liệu xác định được.",
+      "sourceNote": "Luật 36/2024/QH15; Luật 118/2025/QH15; bản hợp nhất 55/VBHN-VPQH do người dùng cung cấp."
+    },
+    {
+      "id": "road-law-scope",
+      "keywords": [
+        "Luật Trật tự an toàn giao thông đường bộ quy định những gì",
+        "phạm vi Luật 36/2024/QH15",
+        "nội dung Luật giao thông đường bộ mới",
+        "Luật 36 có bao nhiêu nội dung"
+      ],
+      "answer": "Luật 36/2024/QH15 gồm 9 chương, 89 điều. Ngoài quy tắc đi đường, luật còn quy định về phương tiện và điều kiện tham gia giao thông, giấy phép lái xe, vận tải, tuần tra kiểm soát, quyền và trách nhiệm của người tham gia giao thông, xử lý tình huống tai nạn và trách nhiệm quản lý nhà nước. Nếu bạn nêu chủ đề cụ thể, mình có thể tra tiếp điều khoản liên quan thay vì suy rộng từ phần tổng quan.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 1 và cấu trúc văn bản."
     },
     {
       "id": "road-law-general-principles",
       "keywords": [
         "nguyên tắc bảo đảm an toàn giao thông",
-        "trách nhiệm tham gia giao thông",
-        "quy tắc giao thông chung"
+        "trách nhiệm khi tham gia giao thông",
+        "quy tắc giao thông chung",
+        "Điều 3 Luật Trật tự an toàn giao thông đường bộ"
       ],
-      "answer": "Nguyên tắc cơ bản: tuân thủ pháp luật; bảo đảm giao thông trật tự, an toàn, thông suốt; phòng ngừa tai nạn, ùn tắc và vi phạm; bảo vệ tính mạng, sức khỏe, tài sản. Người tham gia giao thông phải chấp hành quy định, có trách nhiệm giữ an toàn cho mình và người khác; mọi vi phạm phải được phát hiện, ngăn chặn và xử lý nghiêm minh.",
+      "answer": "Điều 3 đặt trọng tâm vào việc tuân thủ pháp luật, giữ giao thông trật tự, an toàn và thông suốt, phòng ngừa vi phạm, tai nạn và ùn tắc, đồng thời bảo vệ tính mạng, sức khỏe, tài sản và môi trường. Nói ngắn gọn, mỗi người cần chấp hành quy tắc và chủ động tránh gây nguy hiểm cho mình lẫn người khác.",
       "sourceNote": "Luật 36/2024/QH15, Điều 3."
     },
     {
       "id": "road-law-prohibited",
       "keywords": [
-        "hành vi bị nghiêm cấm",
-        "nghiêm cấm giao thông",
-        "vi phạm cấm"
+        "các hành vi bị nghiêm cấm khi tham gia giao thông",
+        "hành vi cấm theo Điều 9",
+        "có nồng độ cồn có bị cấm không",
+        "lái xe không giấy phép có bị nghiêm cấm không",
+        "dùng điện thoại khi lái xe",
+        "Luật quy định thế nào về việc lái xe sau khi uống rượu bia?"
       ],
-      "answer": "Luật nghiêm cấm nhiều hành vi, gồm: lái xe không GPLX; có nồng độ cồn hoặc ma túy; chống đối người thi hành công vụ; đua xe hoặc lạng lách; dùng điện thoại cầm tay; giao xe cho người không đủ điều kiện; quá tải, quá khổ; biển số trái phép; can thiệp thiết bị giám sát; bỏ trốn sau tai nạn; không cứu giúp người bị nạn; và các hành vi cản trở, xúc phạm hoặc gây nguy hiểm khác.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 9."
+      "answer": "Điều 9 liệt kê các hành vi bị nghiêm cấm, trong đó có điều khiển phương tiện khi trong máu hoặc hơi thở có nồng độ cồn, có chất ma túy bị cấm, lái xe cơ giới không có giấy phép theo quy định, chống đối hoặc cản trở người thi hành công vụ và nhiều hành vi gây nguy hiểm khác. Đây là phần quy định về hành vi; mức xử phạt cụ thể cần tra thêm văn bản xử phạt có hiệu lực tại thời điểm vi phạm.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 9; không suy ra mức phạt từ điều khoản này."
     },
     {
-      "id": "road-rule-right-and-seats",
+      "id": "road-child-safety",
       "keywords": [
-        "đi bên phải",
-        "thắt dây an toàn",
-        "trẻ em ô tô",
-        "dây đai an toàn",
-        "ghế trẻ em"
+        "thiết bị an toàn cho trẻ em trên ô tô áp dụng từ khi nào",
+        "ghế trẻ em trên ô tô từ ngày nào",
+        "trẻ em dưới 10 tuổi dưới 1m35 ngồi ô tô",
+        "trẻ em ngồi ghế trước ô tô",
+        "khoản 3 Điều 10 có hiệu lực khi nào",
+        "Trẻ em đi ô tô cần dùng thiết bị an toàn từ khi nào?"
       ],
-      "answer": "Người tham gia giao thông đi bên phải theo chiều đi, đúng làn và phần đường quy định. Người lái xe và người được chở trên ô tô phải thắt dây đai tại chỗ có trang bị. Từ 01/01/2026, trẻ em dưới 10 tuổi và cao dưới 1,35 m không được ngồi cùng hàng ghế với người lái, trừ ô tô chỉ có một hàng ghế; lái xe phải sử dụng hoặc hướng dẫn sử dụng thiết bị an toàn phù hợp.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 10."
+      "answer": "Khoản 3 Điều 10 quy định rằng khi chở trẻ em dưới 10 tuổi và cao dưới 1,35 m trên ô tô, không được để trẻ ngồi cùng hàng ghế với người lái, trừ xe chỉ có một hàng ghế; người lái phải sử dụng hoặc hướng dẫn sử dụng thiết bị an toàn phù hợp. Mốc trong Điều 88 của luật gốc là 01/01/2026, nhưng bản hợp nhất 55/VBHN-VPQH đã cập nhật mốc hiệu lực của khoản này thành 01/07/2026 theo nội dung sửa đổi. Hãy căn cứ ngày xảy ra sự việc để xác định mốc nào đang áp dụng.",
+      "sourceNote": "Luật 36/2024/QH15, khoản 3 Điều 10 và khoản 2 Điều 88; Luật 118/2025/QH15; bản hợp nhất 55/VBHN-VPQH do người dùng cung cấp."
     },
     {
       "id": "road-signal-priority",
       "keywords": [
-        "thứ tự báo hiệu",
-        "chấp hành báo hiệu",
-        "hiệu lệnh tín hiệu biển báo",
-        "người điều khiển giao thông"
+        "thứ tự ưu tiên của báo hiệu đường bộ",
+        "đèn xanh nhưng cảnh sát giao thông ra hiệu",
+        "chấp hành biển báo hay vạch kẻ đường",
+        "Điều 11 báo hiệu giao thông"
       ],
-      "answer": "Thứ tự chấp hành báo hiệu từ cao xuống thấp: hiệu lệnh người điều khiển giao thông; đèn tín hiệu; biển báo; vạch kẻ và dấu trên mặt đường; cọc tiêu, tường bảo vệ, rào chắn, tiêu phản quang; thiết bị âm thanh. Khi có biển cố định và biển tạm thời ý nghĩa khác nhau, chấp hành biển tạm thời.",
+      "answer": "Theo Điều 11, thứ tự ưu tiên là hiệu lệnh của người điều khiển giao thông, đèn tín hiệu, biển báo, vạch kẻ đường và dấu hiệu trên mặt đường, các thiết bị chỉ dẫn hoặc rào chắn, rồi đến thiết bị âm thanh. Vì vậy, nếu hiệu lệnh trực tiếp khác với đèn hoặc biển báo, hãy chấp hành hiệu lệnh của người điều khiển giao thông.",
       "sourceNote": "Luật 36/2024/QH15, Điều 11."
     },
     {
-      "id": "traffic-lights",
+      "id": "road-safe-speed",
       "keywords": [
-        "đèn xanh đèn đỏ",
-        "vượt đèn đỏ",
-        "tín hiệu đèn giao thông",
-        "đèn vàng"
+        "quy định tốc độ và khoảng cách giữa các xe",
+        "giữ khoảng cách an toàn với xe trước",
+        "điều chỉnh tốc độ khi trời mưa",
+        "Điều 12 tốc độ giao thông",
+        "Khi nào cần giảm tốc độ và giữ khoảng cách an toàn?"
       ],
-      "answer": "Đèn xanh cho phép đi nhưng vẫn nhường người đi bộ và xe lăn đang qua đường. Đèn vàng phải dừng trước vạch dừng; nếu đã đi trên hoặc qua vạch dừng thì được đi tiếp. Đèn vàng nhấp nháy: được đi nhưng phải quan sát, giảm tốc hoặc dừng nhường đường. Đèn đỏ là cấm đi.",
-      "sourceNote": "Luật 36/2024/QH15, khoản 4 Điều 11."
-    },
-    {
-      "id": "speed-safe-distance",
-      "keywords": [
-        "tốc độ",
-        "giới hạn tốc độ",
-        "khoảng cách an toàn",
-        "giảm tốc độ"
-      ],
-      "answer": "Người lái xe và người điều khiển xe máy chuyên dùng phải tuân thủ tốc độ và khoảng cách an toàn quy định, đồng thời điều chỉnh tốc độ phù hợp cầu, đường, mật độ, địa hình, thời tiết và tình huống thực tế. Phải quan sát, giảm tốc hoặc dừng khi có người đi bộ, người khuyết tật, chướng ngại vật, đường cong, trường học, bến xe, mặt đường trơn trượt hoặc gặp xe ưu tiên.",
+      "answer": "Điều 12 yêu cầu người lái xe tuân thủ tốc độ và khoảng cách an toàn tối thiểu, đồng thời chọn tốc độ phù hợp với tình trạng đường, mật độ giao thông, địa hình, thời tiết và các yếu tố ảnh hưởng khác. Vì vậy, chỉ nhìn biển giới hạn tốc độ là chưa đủ; điều kiện thực tế có thể đòi hỏi đi chậm hơn để bảo đảm an toàn.",
       "sourceNote": "Luật 36/2024/QH15, Điều 12."
     },
     {
-      "id": "lane-overtaking",
+      "id": "road-highway",
       "keywords": [
-        "dùng làn đường",
-        "chuyển làn",
-        "vượt xe",
-        "xin vượt",
-        "nơi cấm vượt"
+        "quy tắc vào đường cao tốc",
+        "nhập làn trên cao tốc",
+        "ra khỏi đường cao tốc thế nào",
+        "dừng xe trên cao tốc",
+        "Điều 25 giao thông trên đường cao tốc",
+        "Cần làm gì khi nhập làn hoặc ra khỏi đường cao tốc?"
       ],
-      "answer": "Xe đi chậm hơn đi sát bên phải. Trên đường nhiều làn cùng chiều, phải đi trong một làn và chỉ chuyển làn ở nơi cho phép, mỗi lần chuyển tối đa một làn liền kề và phải báo hiệu. Khi vượt, nhìn chung phải vượt bên trái; khi vượt xe phía trước phải bảo đảm tầm nhìn, không có xe ngược chiều/chướng ngại và khoảng cách an toàn. Không được vượt trên cầu hẹp một làn, đường cong tầm nhìn hạn chế, đỉnh dốc, nơi giao nhau, đoạn có người qua đường, khi gặp xe ưu tiên hoặc trong hầm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 13 và Điều 14."
-    },
-    {
-      "id": "turn-reverse",
-      "keywords": [
-        "rẽ trái",
-        "rẽ phải",
-        "quay đầu",
-        "chuyển hướng",
-        "lùi xe"
-      ],
-      "answer": "Trước khi chuyển hướng, quan sát, giảm tốc, báo tín hiệu liên tục và chuyển dần sang làn gần hướng rẽ; phải nhường người đi bộ, xe thô sơ và xe ngược chiều. Không quay đầu ở phần đường cho người đi bộ, trên cầu/đầu cầu/gầm cầu vượt, nơi giao nhau đường sắt, đường hẹp/dốc, đường cong tầm nhìn che khuất, cao tốc hoặc hầm. Khi lùi xe phải quan sát hai bên và phía sau, báo hiệu và bảo đảm an toàn.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 15 và Điều 16."
-    },
-    {
-      "id": "parking-stop",
-      "keywords": [
-        "dừng xe",
-        "đỗ xe",
-        "được dừng ở đâu",
-        "vị trí cấm dừng đỗ",
-        "cách xe đỗ"
-      ],
-      "answer": "Dừng xe là đứng yên tạm thời cho người lên xuống hoặc hoạt động khác; đỗ xe là đứng yên không giới hạn thời gian. Không dừng/đỗ bên trái đường một chiều, trên cầu/gầm cầu cấm, đoạn cong gần đỉnh dốc, vạch qua đường, trong phạm vi giao nhau 5 m, trước cổng 5 m hai bên, đường dành riêng cho xe buýt, miệng cống/hầm hoặc che khuất biển báo và đèn tín hiệu. Trên đường phố, xe sát lề/phía vỉa hè bên phải theo chiều đi, bánh gần nhất cách lề/vỉa hè không quá 0,25 m.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 18."
-    },
-    {
-      "id": "pedestrian-road-rules",
-      "keywords": [
-        "người đi bộ",
-        "qua đường",
-        "trẻ em qua đường",
-        "người khuyết tật qua đường"
-      ],
-      "answer": "Người đi bộ đi trên vỉa hè, lề đường hoặc đường dành riêng; nếu không có thì đi sát mép đường bên phải. Nên qua đường tại đèn, vạch kẻ, cầu vượt hoặc hầm và chấp hành tín hiệu. Khi không có báo hiệu, quan sát xe rồi chỉ qua khi bảo đảm an toàn và có tín hiệu bằng tay. Trẻ em dưới 7 tuổi khi qua đường phải có người lớn dẫn dắt; mọi người có trách nhiệm giúp đỡ trẻ em, phụ nữ mang thai, người già, người khuyết tật và người mất năng lực.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 30."
-    },
-    {
-      "id": "motorcycle-helmet",
-      "keywords": [
-        "mũ bảo hiểm",
-        "đội mũ",
-        "xe mô tô",
-        "xe gắn máy",
-        "chở người trên xe máy"
-      ],
-      "answer": "Người lái và người được chở trên xe mô tô hai bánh, mô tô ba bánh hoặc xe gắn máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai. Xe mô tô hai bánh hoặc xe gắn máy nói chung chỉ được chở một người, trừ chở người bệnh, áp giải người vi phạm, trẻ em dưới 12 tuổi hoặc người già/yếu/khuyết tật thì tối đa hai người.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 33."
-    },
-    {
-      "id": "vehicle-classification",
-      "keywords": [
-        "phân loại phương tiện",
-        "xe cơ giới",
-        "xe thô sơ",
-        "xe máy chuyên dùng",
-        "xe gắn máy"
-      ],
-      "answer": "Xe cơ giới gồm ô tô, rơ moóc, sơ mi rơ moóc, xe bốn bánh có động cơ, mô tô và xe gắn máy. Xe thô sơ gồm xe đạp, xe đạp máy (có trợ lực), xích lô, xe lăn người khuyết tật và xe vật nuôi kéo. Xe máy chuyên dùng gồm xe thi công, nông/lâm nghiệp, máy kéo, xe thực hiện chức năng đặc biệt và xe đặc chủng.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 34."
-    },
-    {
-      "id": "registration-inspection",
-      "keywords": [
-        "đăng ký xe",
-        "biển số xe",
-        "kiểm định xe",
-        "giấy chứng nhận kiểm định"
-      ],
-      "answer": "Xe cơ giới và xe máy chuyên dùng tham gia giao thông phải có chứng nhận đăng ký, biển số và bảo đảm chất lượng an toàn kỹ thuật, bảo vệ môi trường. Xe kinh doanh vận tải và một số loại xe chở người/xe đầu kéo/cứu thương có yêu cầu lắp thiết bị giám sát hành trình và, ở một số trường hợp, thiết bị ghi hình người lái. Xe cơ giới nói chung phải kiểm định theo quy định; xe mô tô, xe gắn máy chỉ kiểm định khí thải.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 35 và Điều 42."
-    },
-    {
-      "id": "license-classes",
-      "keywords": [
-        "hạng GPLX",
-        "hạng bằng lái",
-        "GPLX hạng b",
-        "bằng lái ô tô 7 chỗ",
-        "bằng lái xe máy"
-      ],
-      "answer": "Hạng A1 điều khiển mô tô hai bánh đến 125 cm3 hoặc động cơ điện đến 11 kW; hạng A cho mô tô hai bánh trên 125 cm3/11 kW. Hạng B điều khiển ô tô chở đến 8 người và ô tô tải/chuyên dùng thiết kế đến 3.500 kg, cùng xe kéo rơ moóc đến 750 kg. Hạng C1, C dành cho ô tô tải nặng hơn; D1, D2, D dành cho ô tô chở số lượng hành khách tăng dần.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 57."
-    },
-    {
-      "id": "license-age",
-      "keywords": [
-        "độ tuổi lái xe",
-        "bao nhiêu tuổi lái xe",
-        "tuổi cấp bằng",
-        "đi xe máy chưa đủ tuổi"
-      ],
-      "answer": "Người đủ 16 tuổi được điều khiển xe gắn máy; đủ 18 tuổi có thể được cấp GPLX hạng A1, A, B1, B, C1 và chứng chỉ xe máy chuyên dùng. Hạng C từ 21 tuổi; hạng D1, D2, C1E, CE từ 24 tuổi; hạng D, D1E, D2E, DE từ 27 tuổi.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 59."
-    },
-    {
-      "id": "driver-license-points",
-      "keywords": [
-        "điểm GPLX",
-        "12 điểm",
-        "bị trừ điểm bằng lái",
-        "phục hồi điểm"
-      ],
-      "answer": "GPLX có 12 điểm quản lý qua cơ sở dữ liệu. Điểm trừ tùy tính chất và mức độ vi phạm, được cập nhật sau khi quyết định xử phạt có hiệu lực và thông báo cho người vi phạm. Nếu chưa bị trừ hết và không bị trừ điểm trong 12 tháng kể từ lần trừ gần nhất, đủ lại 12 điểm. Khi trừ hết điểm, không được điều khiển phương tiện theo GPLX đó; sau ít nhất 6 tháng, người lái có thể kiểm tra kiến thức pháp luật và, nếu đạt, được phục hồi đủ 12 điểm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 58."
-    },
-    {
-      "id": "driving-time",
-      "keywords": [
-        "thời gian lái xe",
-        "lái xe liên tục",
-        "giới hạn giờ lái",
-        "vận tải nội bộ"
-      ],
-      "answer": "Người lái ô tô không lái quá 10 giờ trong một ngày và không quá 48 giờ trong một tuần. Thời gian lái liên tục không quá 4 giờ. Đơn vị kinh doanh vận tải, đơn vị vận tải nội bộ và người lái đều có trách nhiệm thực hiện quy định này cùng các quy định của Bộ luật Lao động.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 64."
-    },
-    {
-      "id": "highway-rules",
-      "keywords": [
-        "đường cao tốc",
-        "nhập cao tốc",
-        "ra cao tốc",
-        "dừng khẩn cấp",
-        "xe máy cao tốc"
-      ],
-      "answer": "Khi nhập cao tốc, bật tín hiệu xin vào, nhường xe đang chạy và bảo đảm khoảng cách rồi mới nhập sát làn bên phải. Khi ra cao tốc, quan sát biển báo và chuyển dần sang làn sát phải. Không chạy trên làn dừng khẩn cấp/lề đường. Xe gặp sự cố được dừng ở làn dừng khẩn cấp và bật đèn khẩn cấp; nếu không di chuyển được, đặt báo hiệu/dèn cảnh báo phía sau tối thiểu 150 m. Xe máy chuyên dùng tốc độ thấp, mô tô, xe gắn máy, xe thô sơ, người đi bộ nói chung không được đi trên cao tốc.",
+      "answer": "Khi vào cao tốc, người lái cần bật tín hiệu xin vào, nhường xe đang chạy trên cao tốc, quan sát và chỉ nhập làn khi bảo đảm khoảng cách an toàn; nếu có làn tăng tốc thì sử dụng làn đó trước khi nhập. Khi ra, quan sát biển chỉ dẫn và chuyển dần về làn bên phải, dùng làn giảm tốc nếu có. Hãy tuân thủ biển báo và quy tắc cụ thể tại đoạn đường đang đi.",
       "sourceNote": "Luật 36/2024/QH15, Điều 25."
     },
     {
-      "id": "tunnel-rules",
+      "id": "road-pedestrians",
       "keywords": [
-        "đi hầm",
-        "giao thông trong hầm",
-        "đèn hầm",
-        "dừng trong hầm"
+        "người đi bộ đi ở đâu",
+        "người đi bộ qua đường thế nào",
+        "quy định qua đường cho người đi bộ",
+        "Điều 30 người đi bộ"
       ],
-      "answer": "Trong hầm, xe cơ giới và xe máy chuyên dùng phải bật đèn chiếu gần; xe thô sơ phải bật đèn hoặc có vật phát sáng. Không dừng/đỗ trong hầm. Nếu sự cố buộc dừng, đưa xe vào vị trí dừng khẩn cấp, bật đèn khẩn cấp, đặt báo hiệu phía sau an toàn và báo Cảnh sát giao thông hoặc cơ quan quản lý hầm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 26."
+      "answer": "Điều 30 yêu cầu người đi bộ sử dụng vỉa hè, lề đường hoặc lối dành riêng; nếu không có thì đi sát mép đường bên phải theo chiều đi. Nên qua đường ở nơi có tín hiệu, vạch sang đường, cầu vượt hoặc hầm dành cho người đi bộ và tuân theo chỉ dẫn tại đó. Trường hợp đường không có các hạ tầng này, cần quan sát và chỉ qua khi bảo đảm an toàn.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 30."
     },
     {
-      "id": "crossroads-give-way",
+      "id": "road-motorcycle-helmet",
       "keywords": [
-        "nhường đường",
-        "giao nhau",
-        "đường ưu tiên",
-        "vòng xuyến"
+        "đội mũ bảo hiểm xe máy",
+        "chở mấy người trên xe máy",
+        "quy định mũ bảo hiểm xe gắn máy",
+        "Điều 33 xe mô tô xe gắn máy",
+        "Người lái và người ngồi sau xe máy phải đội mũ bảo hiểm thế nào?"
       ],
-      "answer": "Khi gần đường giao nhau, quan sát và giảm tốc. Tại giao nhau đường không ưu tiên với đường ưu tiên hoặc đường nhánh với đường chính, xe từ đường không ưu tiên/nhánh phải nhường xe trên đường ưu tiên/chính. Tại giao nhau không có báo hiệu vòng xuyến, nhường xe đến từ bên phải; tại giao nhau có báo hiệu vòng xuyến, nhường xe đến từ bên trái.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 22."
+      "answer": "Điều 33 quy định người lái và người được chở trên xe mô tô, xe gắn máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng cách. Xe mô tô hai bánh, xe gắn máy thông thường chỉ được chở một người; luật nêu một số ngoại lệ được chở tối đa hai người, như chở người bệnh đi cấp cứu, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 33."
     },
     {
-      "id": "priority-vehicle",
+      "id": "road-helmet-fine",
       "keywords": [
-        "xe ưu tiên",
-        "nhường xe cứu thương",
-        "xe chữa cháy",
-        "còi ưu tiên"
+        "Không đội mũ bảo hiểm hoặc không cài quai đúng cách bị phạt bao nhiêu?",
+        "mức phạt không đội mũ bảo hiểm",
+        "phạt lỗi không cài quai mũ bảo hiểm",
+        "đi xe máy không đội nón bảo hiểm bị phạt bao nhiêu"
       ],
-      "answer": "Xe ưu tiên gồm xe chữa cháy, xe quân sự/công an/kiểm sát khẩn cấp, xe cứu thương, xe hộ đê, xe cứu nạn/cứu hộ/khuẩn tai/dịch bệnh khẩn cấp và đoàn xe tang. Khi có tín hiệu xe ưu tiên, người và phương tiện phải giảm tốc, đi sát lề hoặc dừng nhường đường; trạm thu phí ưu tiên xe qua trạm và không được cản trở.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 27."
+      "answer": "Theo khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP, người điều khiển xe mô tô hoặc xe gắn máy không đội mũ bảo hiểm, hoặc đội nhưng không cài quai đúng quy cách, bị phạt tiền từ 400.000 đến 600.000 đồng. Nghị định 238/2026/NĐ-CP sửa đổi một số điều của Nghị định 168 và có hiệu lực từ 15/08/2026; với vi phạm xảy ra từ mốc này, cần đối chiếu bản sửa đổi theo đúng hành vi và thời điểm. Mức phạt cho người ngồi sau hoặc tình huống ngoại lệ có thể cần tra khoản riêng.",
+      "sourceNote": "Nghị định 168/2024/NĐ-CP, khoản 2 Điều 7; đối chiếu Nghị định 238/2026/NĐ-CP có hiệu lực từ 15/08/2026."
     },
     {
-      "id": "phone-and-alcohol",
+      "id": "road-traffic-lights",
       "keywords": [
-        "dùng điện thoại lái xe",
-        "nồng độ cồn",
-        "ma túy lái xe",
-        "cầm điện thoại"
+        "Gặp đèn vàng hoặc đèn đỏ thì phải xử lý thế nào?",
+        "đèn vàng phải dừng hay đi",
+        "đèn đỏ có được rẽ không",
+        "ý nghĩa đèn tín hiệu giao thông",
+        "Điều 11 đèn tín hiệu giao thông"
       ],
-      "answer": "Luật nghiêm cấm điều khiển phương tiện có nồng độ cồn trong máu/hơi thở, có ma túy hoặc chất kích thích bị cấm. Khi xe đang di chuyển, không được dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác. Cũng không được giao xe cơ giới/xe máy chuyên dùng cho người không đủ điều kiện.",
+      "answer": "Theo Điều 11, đèn đỏ là cấm đi; đèn vàng phải dừng trước vạch dừng, trừ khi xe đã đi trên hoặc qua vạch thì được đi tiếp. Đèn vàng nhấp nháy cho phép đi nhưng phải quan sát, giảm tốc độ hoặc dừng để nhường đường khi cần. Dù đèn xanh, người lái vẫn phải chú ý nhường người đi bộ và xe lăn đang qua đường.",
+      "sourceNote": "Luật 36/2024/QH15, khoản 4 Điều 11."
+    },
+    {
+      "id": "road-phone-rule",
+      "keywords": [
+        "Có được cầm điện thoại khi đang điều khiển xe không?",
+        "dùng điện thoại khi lái xe có bị cấm không",
+        "vừa chạy xe vừa nghe điện thoại",
+        "Điều 9 sử dụng điện thoại khi lái xe"
+      ],
+      "answer": "Không. Luật 36/2024/QH15 nghiêm cấm người đang điều khiển phương tiện tham gia giao thông sử dụng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác. Nếu cần nghe hoặc thao tác, hãy dừng xe ở nơi được phép và bảo đảm an toàn trước.",
       "sourceNote": "Luật 36/2024/QH15, Điều 9."
     },
     {
-      "id": "accident-obligation",
+      "id": "road-accident-duties",
       "keywords": [
-        "gây tai nạn",
-        "sau tai nạn làm gì",
-        "bỏ trốn tai nạn",
-        "cứu người bị nạn"
+        "gây tai nạn giao thông phải làm gì",
+        "trách nhiệm sau tai nạn giao thông",
+        "bỏ đi sau tai nạn",
+        "người có mặt tại hiện trường tai nạn cần làm gì",
+        "Điều 80 tai nạn giao thông",
+        "Sau khi xảy ra tai nạn giao thông, người liên quan cần làm gì?"
       ],
-      "answer": "Người gây tai nạn phải dừng xe, cảnh báo nguy hiểm, giữ nguyên hiện trường, trợ giúp người bị nạn và báo Công an/cơ sở y tế/UBND gần nhất. Phải ở lại đến khi người công an đến, trừ trường hợp đi cấp cứu hoặc có nguy cơ đe dọa tính mạng/sức khỏe; vẫn phải trình báo ngay. Người có mặt phải cứu giúp, báo tin, bảo vệ hiện trường/tài sản và cung cấp thông tin. Bỏ trốn hoặc cố ý không cứu giúp người bị nạn là hành vi bị nghiêm cấm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 80 và khoản 26 Điều 9."
-    },
-    {
-      "id": "accident-report",
-      "keywords": [
-        "báo tai nạn",
-        "gọi công an tai nạn",
-        "tiếp nhận tin báo tai nạn",
-        "địa chỉ báo tai nạn"
-      ],
-      "answer": "Khi phát hiện tai nạn, báo ngay cho cơ quan Công an, cơ sở khám chữa bệnh hoặc Ủy ban nhân dân gần nhất. Cơ quan Công an nhận tin phải tổ chức lực lượng đến hiện trường. Cơ sở y tế phải báo cơ quan Công an gần nhất và xét nghiệm nồng độ cồn, ma túy hoặc chất kích thích ở người điều khiển liên quan.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 81."
-    },
-    {
-      "id": "traffic-stop-check",
-      "keywords": [
-        "dừng xe kiểm tra",
-        "csgt dừng xe",
-        "căn cứ dừng phương tiện",
-        "tuần tra kiểm soát"
-      ],
-      "answer": "Cảnh sát giao thông có thể dừng phương tiện khi phát hiện hoặc có căn cứ xác định vi phạm, theo mệnh lệnh/kế hoạch tuần tra cần dừng mới phát hiện được vi phạm, để bảo vệ an ninh quốc gia/trật tự xã hội/phòng chống tội phạm/thiên tai/dịch bệnh/cháy nổ/cứu nạn cứu hộ, hoặc khi có tin báo, tố giác, phản ánh về tội phạm và vi phạm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 66."
-    },
-    {
-      "id": "vehicle-cargo-rules",
-      "keywords": [
-        "vận chuyển hàng",
-        "xe tải",
-        "quá tải",
-        "chằng buộc hàng",
-        "hàng cồng kềnh"
-      ],
-      "answer": "Xe vận chuyển hàng hóa phải kiểm tra điều kiện an toàn, mang đủ giấy tờ, sắp xếp gọn gàng và chằng buộc chắc chắn; không vượt khối lượng/khổ giới hạn, che khuất tầm nhìn hoặc che biển số/đèn. Hàng rời, vật liệu xây dựng và phế thải phải che đậy kín, không để rơi vãi. Hàng hóa xếp vượt trước/sau xe phải có báo hiệu đỏ ban ngày và đèn/báo hiệu ban đêm.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 49."
-    },
-    {
-      "id": "dangerous-cargo",
-      "keywords": [
-        "hàng nguy hiểm",
-        "giấy phép vận chuyển hàng nguy hiểm",
-        "biểu trưng hàng nguy hiểm"
-      ],
-      "answer": "Hàng hóa nguy hiểm là hàng có chất hoặc vật phẩm có khả năng gây nguy hại tính mạng, sức khỏe, môi trường, an toàn và an ninh. Việc vận chuyển phải có giấy phép; xe phải dán biểu trưng nhận diện và lắp đèn/tín hiệu cảnh báo. Người lái hoặc người áp tải phải được tập huấn.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 51."
-    },
-    {
-      "id": "student-bus-rules",
-      "keywords": [
-        "xe đưa đón học sinh",
-        "xe chở trẻ em",
-        "giám sát trẻ trên xe",
-        "chống bỏ quên trẻ"
-      ],
-      "answer": "Xe ô tô kinh doanh chở trẻ em mầm non/học sinh phải có thiết bị ghi hình trẻ em, thiết bị cảnh báo/chống bỏ quên trẻ, dây đai hoặc ghế phù hợp lứa tuổi và màu sơn theo quy định. Xe từ 29 chỗ trở lên chở từ 27 trẻ em tiểu học trở lên phải có ít nhất 2 người quản lý. Người quản lý và lái xe phải kiểm tra trẻ khi xuống xe và không để trẻ trên xe sau khi cả hai đã rời xe.",
-      "sourceNote": "Luật 36/2024/QH15, Điều 46."
+      "answer": "Điều 80 yêu cầu người gây tai nạn và người liên quan dừng xe, cảnh báo nguy hiểm, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho cơ quan Công an, cơ sở khám chữa bệnh hoặc Ủy ban nhân dân gần nhất. Người liên quan phải ở lại hiện trường theo quy định, trừ trường hợp cần đưa người bị nạn đi cấp cứu hoặc lý do chính đáng khác được luật quy định.",
+      "sourceNote": "Luật 36/2024/QH15, Điều 80."
     }
   ]
 }

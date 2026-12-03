@@ -43,6 +43,10 @@
   background: #94a3b8;
 }
 
+.suggestion-scroll {
+  scrollbar-color: #808080 #0b2545;
+}
+
 @keyframes typingBounce {
   0%,
   80%,

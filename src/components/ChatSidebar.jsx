@@ -61,7 +61,7 @@ export default function ChatSidebar({
       </div>
 
       {/* Chủ đề gợi ý */}
-      <div className="flex-1 overflow-y-auto p-3.5">
+      <div className="suggestion-scroll flex-1 overflow-y-auto p-3.5">
         <p className="px-2 text-xs font-semibold text-slate-400">
           Chủ đề gợi ý
         </p>
